@@ -11,15 +11,17 @@ export const metadata: Metadata = {
 };
 
 const BRANCHES = [
-  { name: 'Nairobi', count: '4', text: 'Head Office: Pamstech House, 3rd Floor, Woodvale Groove, Westlands' },
-  { name: 'Mombasa', count: '3', text: 'Covering Coast Region including port vehicle valuations' },
-  { name: 'Kisumu', count: '2', text: 'Serving Western Kenya and Nyanza Region' },
-  { name: 'Nakuru', count: '2', text: 'Covering Rift Valley corridor' },
-  { name: 'Eldoret', count: '2', text: 'Serving North Rift and highlands' },
-  { name: 'Thika', count: '1', text: 'Kiambu County and neighbouring areas' },
-  { name: 'Nyeri', count: '1', text: 'Mount Kenya region' },
-  { name: 'Embu', count: '1', text: 'Eastern corridor coverage' },
-  { name: 'Countrywide Mobile', count: '50+', text: 'Mobile assessors deployed on request across all 47 counties' }
+  { name: 'Nairobi', text: 'Head Office: Pamstech House, 3rd Floor, Woodvale Groove, Westlands' },
+  { name: 'Mombasa', text: 'Covering Coast Region including port vehicle valuations' },
+  { name: 'Kisumu', text: 'Serving Western Kenya and Nyanza Region' },
+  { name: 'Nakuru', text: 'Covering Rift Valley corridor' },
+  { name: 'Eldoret', text: 'Serving North Rift and highlands' },
+  { name: 'Thika', text: 'Serving Kiambu County and neighbouring areas' },
+  { name: 'Kiambu', text: 'Serving Kiambu town and the greater metropolitan area' },
+  { name: 'Kitengela', text: 'Serving Kajiado County and the Nairobi–Namanga corridor' },
+  { name: 'Nyeri', text: 'Mount Kenya region' },
+  { name: 'Embu', text: 'Eastern corridor coverage' },
+  { name: 'Countrywide Mobile', text: 'Mobile assessors deployed on request across all 47 counties' }
 ];
 
 export default function BranchesPage() {
@@ -72,7 +74,7 @@ export default function BranchesPage() {
               <div className="branch-list">
                 {BRANCHES.map((b) => (
                   <div className="branch-item" key={b.name}>
-                    <h4>{b.name} <span className="count">{b.count}</span></h4>
+                    <h4>{b.name}</h4>
                     <p>{b.text}</p>
                   </div>
                 ))}

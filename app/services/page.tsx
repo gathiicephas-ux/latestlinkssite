@@ -21,8 +21,8 @@ const SERVICES = [
     ],
     ctaLabel: 'Request an Insurance Valuation',
     type: 'insurance',
-    image: '/images/IMG-20260610-WA0054.jpg',
-    imageAlt: 'Links assessor examining a vehicle engine bay for an insurance valuation'
+    image: '/images/ai/accident-claim-assessment.jpg',
+    imageAlt: 'Insurance claim form on a clipboard being reviewed beside a vehicle'
   },
   {
     id: 'bank-valuation',

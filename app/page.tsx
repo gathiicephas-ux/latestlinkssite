@@ -30,7 +30,7 @@ const jsonLd = {
   url: 'https://www.linksvaluers.com',
   telephone: '+254722388260',
   email: 'info@linksvaluers.com',
-  image: 'https://www.linksvaluers.com/images/IMG-20260610-WA0054.jpg',
+  image: 'https://www.linksvaluers.com/images/ai/quality-inspection.jpg',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Pamstech House, 3rd Floor, Woodvale Groove, Westlands',
@@ -128,7 +128,7 @@ export default function HomePage() {
 
       <section className="hero">
         <div className="hero__bg">
-          <Image src="/images/IMG-20260610-WA0054.jpg" alt="Certified Links assessor inspecting a vehicle engine bay during a valuation" fill style={{ objectFit: 'cover' }} priority />
+          <Image src="/images/ai/quality-inspection.jpg" alt="Certified Links assessor inspecting a vehicle in a bright showroom" fill style={{ objectFit: 'cover' }} priority />
         </div>
         <div className="container hero__inner">
           <span className="eyebrow">Kenya&rsquo;s Trusted Vehicle Valuation Authority</span>
@@ -182,7 +182,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section bg-dark" style={{ paddingTop: 0 }}>
+      <section className="section bg-offwhite" style={{ paddingTop: 0 }}>
         <div className="container">
           <Reveal className="sec-head center">
             <span className="eyebrow">What We Do</span>
@@ -193,7 +193,7 @@ export default function HomePage() {
               {SERVICES.map((svc) => {
                 const Icon = svc.icon;
                 return (
-                  <Link className="svc-card" href={svc.href} key={svc.title}>
+                  <Link className="svc-card svc-card--light" href={svc.href} key={svc.title}>
                     <div className="svc-card__icon"><Icon className="ico" /></div>
                     <h3>{svc.title}</h3>
                     <p>{svc.text}</p>
@@ -280,10 +280,10 @@ export default function HomePage() {
               <span className="eyebrow">Trusted By</span>
               <div className="qmark">&ldquo;</div>
               <blockquote>
-                Links has been our trusted valuation partner for over five years. Their reports are consistently
-                accurate, delivered on time, and accepted without question by our credit committee.
+                The process was smooth from start to finish — professional, courteous staff and a report delivered
+                exactly on time. Communication was excellent and every question we raised was addressed quickly.
               </blockquote>
-              <cite><b>Wanjiku Kamau</b> — Head of Asset Finance, Leading Kenyan Bank</cite>
+              <cite><b>Eddy Rombosia</b> — Old Mutual</cite>
             </>
           </Reveal>
         </div>

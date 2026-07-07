@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Reveal from '@/components/Reveal';
 import LogoCard from '@/components/LogoCard';
+import TestimonialSlider from '@/components/TestimonialSlider';
 import { partnerGroups, LOGO_MAP } from '@/lib/partners';
 
 export const metadata: Metadata = {
@@ -28,6 +29,26 @@ const TESTIMONIALS = [
     quote: 'Links delivered under extreme pressure and ahead of schedule. Their professionalism under tight deadlines is unmatched in the Kenyan market.',
     name: 'Chief Risk Officer',
     role: 'Top-Tier Kenyan Bank — Fleet Valuation Project'
+  },
+  {
+    quote: 'Scheduling was fast and convenient, with clear instructions throughout. The report was detailed, easy to interpret, and fully accurate — every point we agreed on was covered. We would strongly recommend Links.',
+    name: 'Kenya Orient Insurance',
+    role: 'Partner Feedback Survey'
+  },
+  {
+    quote: 'The process was smooth from start to finish — professional, courteous staff and a report delivered exactly on time. Communication was excellent and every question we raised was addressed quickly.',
+    name: 'Eddy Rombosia',
+    role: 'Old Mutual'
+  },
+  {
+    quote: 'The valuer was on time, professional and fast. The process was smooth, and I received a report I was satisfied with.',
+    name: 'Verified Client',
+    role: 'Individual Client'
+  },
+  {
+    quote: 'The process was efficient — the valuer was punctual and professional throughout. I received my report and was happy with the value given.',
+    name: 'Verified Client',
+    role: 'Individual Client'
   }
 ];
 
@@ -84,16 +105,8 @@ export default function ClientsPage() {
             <span className="eyebrow">In Their Words</span>
             <h2 className="section-title">What Our Clients Say</h2>
           </Reveal>
-          <Reveal className="testi-grid">
-            <>
-              {TESTIMONIALS.map((t) => (
-                <div className="testi-card" key={t.name}>
-                  <div className="stars">★★★★★</div>
-                  <p>&ldquo;{t.quote}&rdquo;</p>
-                  <cite><b>{t.name}</b>{t.role}</cite>
-                </div>
-              ))}
-            </>
+          <Reveal>
+            <TestimonialSlider testimonials={TESTIMONIALS} />
           </Reveal>
         </div>
       </section>
